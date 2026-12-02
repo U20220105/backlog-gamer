@@ -6,5 +6,5 @@
 //               variable WEB_ORIGIN que configuraste en la API de Render.
 // Después vuelve a ejecutar:  pnpm package:win
 // ──────────────────────────────────────────────────────────────
-export const apiOrigin = "https://TU-API.onrender.com";
-export const webOrigin = "https://TU-WEB.onrender.com";
+export const apiOrigin = "https://backlog-gamer-api.onrender.com";
+export const webOrigin = "https://backlog-gamer-web.onrender.com";
