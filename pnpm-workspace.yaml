@@ -1,0 +1,19 @@
+packages:
+  - client
+  - server
+catalog:
+  vite: npm:@voidzero-dev/vite-plus-core@1.6.0
+  vite-plus: 1.6.0
+overrides:
+  vite: npm:@voidzero-dev/vite-plus-core@1.6.0
+peerDependencyRules:
+  allowedVersions:
+    vite: "*"
+saveExact: true
+engineStrict: true
+allowBuilds:
+  argon2: true
+  electron: true
+  electron-winstaller: false
+minimumReleaseAgeExclude:
+  - electron@45.4.1

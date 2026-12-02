@@ -1,0 +1,28 @@
+appId: io.github.u20220105.backlogger
+productName: Backlog Gamer
+asar: true
+npmRebuild: false
+directories:
+  output: release
+files:
+  - package.json
+  - electron/main.js
+  - electron/preload.cjs
+  - electron/actions.js
+  - electron/session-api.js
+  - electron/origins.js
+  - client/dist/**
+win:
+  # Evita descargar herramientas de firma que fallan en Windows sin permisos de administrador.
+  signAndEditExecutable: false
+  target:
+    - target: nsis
+      arch: x64
+    - target: portable
+      arch: x64
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  artifactName: Backlog-Gamer-Setup-${version}.${ext}
+portable:
+  artifactName: Backlog-Gamer-Portable-${version}.${ext}

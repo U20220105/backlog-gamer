@@ -1,0 +1,26 @@
+{
+  "name": "backlog-gamer",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "packageManager": "pnpm@12.18.0",
+  "engines": {
+    "node": "26.13.1"
+  },
+  "scripts": {
+    "dev:client": "pnpm --filter @backlog/client dev",
+    "dev:server": "pnpm --filter @backlog/server dev",
+    "build": "pnpm --filter @backlog/client build",
+    "check": "pnpm --filter @backlog/client check",
+    "test": "pnpm --filter @backlog/server test",
+    "desktop": "pnpm build && electron .",
+    "package:win": "pnpm build && electron-builder --config electron/builder.yml --win --x64 --publish never"
+  },
+  "devDependencies": {
+    "electron": "45.4.1",
+    "electron-builder": "26.18.0"
+  },
+  "main": "electron/main.js",
+  "description": "Backlog Gamer: registro personal de videojuegos (web y escritorio con Electron)",
+  "author": "U20220105"
+}
