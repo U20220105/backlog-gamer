@@ -14,7 +14,7 @@ Aplicación para llevar el registro personal de tus videojuegos: qué tienes pen
 
 ## Enlaces
 
-- Versión web en línea: (https://backlog-gamer-web.onrender.com)
+- Versión web en línea: https://backlog-gamer-web.onrender.com
 - Video de demostración: https://youtu.be/7cv0wAWD1gA
 
 ## Tecnologías
